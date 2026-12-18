@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="aj-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1c1747"/>
+      <stop offset="58%" stop-color="#4b3bff"/>
+      <stop offset="100%" stop-color="#7a5cff"/>
+    </linearGradient>
+    <radialGradient id="aj-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(54 10) rotate(135) scale(34)">
+      <stop offset="0%" stop-color="#ff8fc0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff8fc0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#aj-bg)"/>
+  <rect width="64" height="64" rx="18" fill="url(#aj-glow)"/>
+  <path d="M12 45L20.5 19L29 45" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.4 36.5H25.6" stroke="#ff8fc0" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M39.5 19H47V38C47 42.8 43.6 45.5 39 45.5C36.6 45.5 34.8 44.5 33.6 43.1" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="43.5" r="2.8" fill="#ff8fc0"/>
+</svg>
